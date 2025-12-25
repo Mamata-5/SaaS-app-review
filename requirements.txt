@@ -1,0 +1,7 @@
+selenium
+webdriver-manager
+fake-useragent
+requests
+beautifulsoup4
+lxml
+python-dateutil

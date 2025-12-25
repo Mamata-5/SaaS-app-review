@@ -1,0 +1,27 @@
+[
+    {
+      "title": "User-friendly communication platform",
+      "review": "Slack is very easy to use and helps keep all team conversations in one place. It has reduced email dependency significantly in our organization.",
+      "date": "2024-01-15",
+      "reviewer": "IT Administrator",
+      "rating": 4.5,
+      "source": "Capterra"
+    },
+    {
+      "title": "Great for collaboration but needs better search",
+      "review": "Slack supports collaboration extremely well, especially for remote teams. However, finding older messages can sometimes be challenging.",
+      "date": "2024-03-08",
+      "reviewer": "Project Manager",
+      "rating": 4.0,
+      "source": "Capterra"
+    },
+    {
+      "title": "Solid messaging tool for growing teams",
+      "review": "As our company scaled, Slack helped maintain transparency across departments. The integrations are very useful, though the pricing can increase quickly.",
+      "date": "2024-05-21",
+      "reviewer": "Operations Manager",
+      "rating": 4.0,
+      "source": "Capterra"
+    }
+  ]
+  
